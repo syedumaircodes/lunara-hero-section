@@ -1,75 +1,39 @@
-# React + TypeScript + Vite
+# Lunara – Premium E-Commerce Hero Section
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+An elegant, editorial-style hero section for a luxury bedding and mattress brand. Built with React, Tailwind CSS, TypeScript, and Vite, this component features a warm, minimalist aesthetic, sophisticated typography pairing, and a clean layout optimized for high-end retail conversion.
 
-Currently, two official plugins are available:
+![UI Showcase](./public/README.png)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Design & Aesthetics
 
-## React Compiler
+- Editorial Minimalism: Uses a soft, warm off-white/cream background (#F9F6F0 or similar) to evoke calm, comfort, and luxury.
+- Premium Typography: High-contrast layout pairing a classic, elegant serif for the main hook (Better sleep changes everything) with tracked-out, clean sans-serif for secondary links and micro-copy.
+- Asymmetrical Layout: A split-grid design balancing heavy typography on the left with a prominent, artistic hero image/composition on the right.
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+## Tech Stack
 
-Note: This will impact Vite dev & build performances.
+- Framework: React 18+
+- Build Tool: Vite (For instant hot reloading and ultra-lean production bundles)
+- Styling: Tailwind CSS (Utilizing custom spacing, arbitrary values, or config extensions for the exact warm palette)
+- Language: TypeScript (Type-safe navigation arrays and interactive cart count states)
 
-## Expanding the ESLint configuration
+## Getting Started
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+1. Clone the repository
+   ```Bash
+   git clone https://github.com/your-username/lunara-hero-section.git
+   cd lunara-hero-section
+   ```
+2. Install dependencies
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+   ```Bash
+   npm install
+   ```
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+3. Run the development server
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+```Bash
+npm run dev
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
-
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+Open http://localhost:5173 in your browser to view the result.
